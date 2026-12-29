@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">Voice of Arewa (VOA)</string>
+    <string name="station_full_name">VOICE OF AREWA</string>
+    <string name="station_callsign">VOA</string>
+    <string name="station_tagline">Live Global Broadcast • News, Culture &amp; Voices</string>
+    <string name="station_location">Northern Nigeria • Streaming Worldwide</string>
+    <string name="notification_channel_name">VOA Live Playback</string>
+    <string name="notification_channel_description">Controls for background radio streaming and lock screen playback</string>
+
+    <string name="status_live">ON AIR</string>
+    <string name="status_buffering">CONNECTING</string>
+    <string name="status_paused">STANDBY</string>
+    <string name="status_error">SIGNAL LOST</string>
+    <string name="status_timer_stopped">TIMER ENDED</string>
+
+    <string name="nav_on_air">On Air</string>
+    <string name="nav_visualizer">Spectrum</string>
+    <string name="nav_settings">Studio</string>
+
+    <string name="cd_play">Play live stream</string>
+    <string name="cd_pause">Pause live stream</string>
+    <string name="cd_mute">Mute audio</string>
+    <string name="cd_unmute">Unmute audio</string>
+    <string name="cd_sleep_timer">Sleep timer</string>
+    <string name="cd_expand_visualizer">Expand fullscreen visualizer</string>
+    <string name="cd_exit_visualizer">Exit fullscreen visualizer</string>
+    <string name="cd_settings">Open studio settings</string>
+    <string name="cd_station_hero">Voice of Arewa broadcast studio microphone</string>
+    <string name="cd_station_cover">Voice of Arewa broadcast emblem</string>
+    <string name="cd_about_banner">Radio transmission tower at twilight</string>
+    <string name="cd_share_stream">Share station link</string>
+    <string name="cd_reconnect">Reconnect stream</string>
+
+    <string name="sleep_timer_title">Sleep Timer</string>
+    <string name="sleep_timer_subtitle">Automatically fades out and stops playback</string>
+    <string name="sleep_timer_off">Off</string>
+    <string name="sleep_timer_active">Stopping in %1$s</string>
+    <string name="sleep_timer_custom">Custom</string>
+    <string name="sleep_timer_add_5m">+5 min</string>
+    <string name="sleep_timer_cancel">Cancel Timer</string>
+    <string name="sleep_timer_start">Start Timer</string>
+    <string name="sleep_timer_minutes_short">%1$dm</string>
+    <string name="sleep_timer_minutes_label">%1$d min</string>
+
+    <string name="viz_title">SPECTRUM ANALYZER</string>
+    <string name="viz_style_bars">Bars</string>
+    <string name="viz_style_mirror">Wave</string>
+    <string name="viz_style_matrix">LED</string>
+    <string name="viz_style_radial">Halo</string>
+    <string name="viz_idle_hint">Press play for live audio-reactive FFT analysis</string>
+    <string name="viz_source_live">LIVE PCM FFT</string>
+    <string name="viz_source_standby">STANDBY</string>
+
+    <string name="settings_title">Studio &amp; Stream</string>
+    <string name="settings_stream_section">BROADCAST SOURCE</string>
+    <string name="settings_stream_url_label">Primary Stream URL</string>
+    <string name="settings_stream_apply">Save &amp; Tune</string>
+    <string name="settings_stream_reset">Reset Default</string>
+    <string name="settings_fallback_title">Auto-Refresh Stream Token</string>
+    <string name="settings_fallback_subtitle">Automatically switch to the live Zeno.fm relay if a signed stream token expires</string>
+    <string name="settings_reconnect_title">Auto-Reconnect</string>
+    <string name="settings_reconnect_subtitle">Retry automatically after brief network interruptions</string>
+    <string name="settings_fadeout_title">Smooth Sleep Fade-Out</string>
+    <string name="settings_fadeout_subtitle">Gently lower volume over 3 seconds before sleep timer stops playback</string>
+    <string name="settings_sensitivity_title">Spectrum Sensitivity</string>
+    <string name="settings_ambient_dim_title">Dim Mode in Fullscreen</string>
+    <string name="settings_ambient_dim_subtitle">Lower visualizer glow for nightstand listening</string>
+    <string name="settings_notifications_title">Lock Screen &amp; Notification Controls</string>
+    <string name="settings_notifications_granted">Enabled — controls stay active while locked or in background</string>
+    <string name="settings_notifications_denied">Tap to allow playback notifications on Android 13+</string>
+    <string name="settings_notifications_enable">Allow</string>
+    <string name="settings_about_title">About Voice of Arewa</string>
+    <string name="settings_about_body">Dedicated 24/7 digital radio streaming engineered for clear audio, uninterrupted background listening, lock screen media controls, and zero-permission live FFT spectrum visualization.</string>
+    <string name="share_message">Listen live to Voice of Arewa (VOA) Radio: %1$s</string>
+    <string name="error_invalid_url">Enter a valid HTTPS streaming URL</string>
+</resources>

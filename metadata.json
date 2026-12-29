@@ -1,0 +1,6 @@
+{
+  "name": "Voice of Arewa (VOA)",
+  "description": "Live radio streaming app for Voice of Arewa (VOA) with background playback, lock screen controls, real-time FFT spectrum analyzer, and a built-in sleep timer in a sleek dark studio UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
